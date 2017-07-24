@@ -1,3 +1,36 @@
+# Names
+
+quicktype doesn't sound like something a company pays for.
+
+* typegen – sounds kind of enterprisey!
+* typeof
+* typed.io
+
+Easily installable self-contained executable, free and anonymous for JSON and common languages.
+
+Easy to upgrade to pro for more type providers and target languages. E.g. generate types for a spreadsheet
+
+Website with same functionality as CLI
+
+How does this relate to swagger?
+
+Print QR code for donations in comment. Bitcoin donations!
+
+# Related projects
+
+https://github.com/jdorfman/awesome-json-datasets
+http://json-schema.org
+
+## .NET
+
+https://github.com/RSuter/NJsonSchema
+
+## Python
+
+https://github.com/beregond/jsonmodels
+https://github.com/cwacek/python-jsonschema-objects
+https://stackoverflow.com/questions/12465588/convert-a-json-schema-to-a-python-class
+
 # Conferences 2017
 
 ## GothamGo - NYC - October 5-6
