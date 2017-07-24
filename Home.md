@@ -1,11 +1,3 @@
-# Names
-
-quicktype doesn't sound like something a company pays for.
-
-* typegen – sounds kind of enterprisey!
-* typeof
-* typed.io
-
 Easily installable self-contained executable, free and anonymous for JSON and common languages.
 
 Easy to upgrade to pro for more type providers and target languages. E.g. generate types for a spreadsheet
