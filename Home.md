@@ -10,23 +10,23 @@ Print QR code for donations in comment. Bitcoin donations!
 
 # Related projects
 
-https://github.com/jdorfman/awesome-json-datasets
-http://json-schema.org
+* https://github.com/jdorfman/awesome-json-datasets
+* http://json-schema.org
 
 ## .NET
 
-https://github.com/RSuter/NJsonSchema
+* https://github.com/RSuter/NJsonSchema
 
 ## Python
 
-https://github.com/beregond/jsonmodels
-https://github.com/cwacek/python-jsonschema-objects
-https://stackoverflow.com/questions/12465588/convert-a-json-schema-to-a-python-class
+* https://github.com/beregond/jsonmodels
+* https://github.com/cwacek/python-jsonschema-objects
+* https://stackoverflow.com/questions/12465588/convert-a-json-schema-to-a-python-class
 
 ## GraphQL
 
-[Static types for queries in Swift](https://dev-blog.apollodata.com/mapping-graphql-types-to-swift-aa85e5693db4)
-[Same thing for JS/Flow](https://dev-blog.apollodata.com/a-stronger-typed-react-apollo-c43bd52be0d8)
+* [Static types for queries in Swift](https://dev-blog.apollodata.com/mapping-graphql-types-to-swift-aa85e5693db4)
+* [Same thing for JS/Flow](https://dev-blog.apollodata.com/a-stronger-typed-react-apollo-c43bd52be0d8)
 
 # Conferences
 
