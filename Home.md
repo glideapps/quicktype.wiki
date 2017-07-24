@@ -23,6 +23,11 @@ https://github.com/beregond/jsonmodels
 https://github.com/cwacek/python-jsonschema-objects
 https://stackoverflow.com/questions/12465588/convert-a-json-schema-to-a-python-class
 
+## GraphQL
+
+[Static types for queries in Swift](https://dev-blog.apollodata.com/mapping-graphql-types-to-swift-aa85e5693db4)
+[Same thing for JS/Flow](https://dev-blog.apollodata.com/a-stronger-typed-react-apollo-c43bd52be0d8)
+
 # Conferences
 
 ## 2017
