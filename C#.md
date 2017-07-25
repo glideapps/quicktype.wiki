@@ -1,0 +1,1 @@
+* [Support `dynamic` in some(?) cases](https://thewayofcode.wordpress.com/2012/09/18/c-dynamic-object-and-json-serialization-with-json-net/)
