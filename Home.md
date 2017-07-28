@@ -54,6 +54,10 @@ https://www.thestrangeloop.com
 
 https://2017.restfest.org/us/about.html
 
+### Elm Conf - St. Louis, MO - September 28
+
+http://www.elm-conf.us
+
 ### GothamGo - NYC - October 5-6
 
 http://gothamgo.com/
