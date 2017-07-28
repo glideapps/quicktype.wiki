@@ -30,7 +30,25 @@ Print QR code for donations in comment. Bitcoin donations!
 
 # Conferences
 
+## To look out for next year
+
+### PolyConf
+
+https://polyconf.com
+
+### LambdaConf
+
+http://lambdaconf.us
+
+### StrangeLoop
+
+https://www.thestrangeloop.com
+
 ## 2017
+
+### RestFest - South Carolina - September 14-16
+
+https://2017.restfest.org/us/about.html
 
 ### GothamGo - NYC - October 5-6
 
