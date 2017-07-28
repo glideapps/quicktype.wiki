@@ -40,6 +40,10 @@ https://polyconf.com
 
 http://lambdaconf.us
 
+### Fluent
+
+https://conferences.oreilly.com/fluent/fl-ca
+
 ### StrangeLoop
 
 https://www.thestrangeloop.com
