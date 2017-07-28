@@ -76,6 +76,10 @@ https://www.tryswift.co/events/2017/bangalore/
 
 ## 2018
 
+### Lambda Days - Krakow, Poland - February 22, 23
+
+http://www.lambdadays.org/lambdadays2018#call-for-papers
+
 ### try! Swift - Tokyo - March 2018
 
 https://www.tryswift.co/events/2018/tokyo/en/
