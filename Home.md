@@ -84,6 +84,12 @@ https://www.tryswift.co/events/2017/bangalore/
 
 ## 2018
 
+### NDC - London - January 15-19
+
+http://ndc-london.com/page/call-for-papers/
+
+CfP open until October 1.
+
 ### Lambda Days - Krakow, Poland - February 22, 23
 
 http://www.lambdadays.org/lambdadays2018#call-for-papers
